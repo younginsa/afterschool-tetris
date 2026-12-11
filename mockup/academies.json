@@ -4,7 +4,7 @@
   "lng": 127.0457384937563,
   "lat": 37.30389632012045
  },
- "generatedAt": "2026-12-10T08:42:26.103Z",
+ "generatedAt": "2026-12-11T09:58:26.417Z",
  "academies": [
   {
    "id": "kakao-706775175",
@@ -538,6 +538,55 @@
     }
    ],
    "placeUrl": "http://place.map.kakao.com/291023754"
+  },
+  {
+   "id": "kakao-1174822149",
+   "name": "미래앤영어",
+   "address": "경기 수원시 영통구 웰빙타운로49번길 36",
+   "phone": "010-8917-9997",
+   "distanceKm": 0.12,
+   "subjects": [
+    "english"
+   ],
+   "shuttleAvailable": true,
+   "monthlyCostKRW": 330000,
+   "fitScore": 68,
+   "emoji": "🇺🇸",
+   "lng": 127.047096659439,
+   "lat": 37.3040732915296,
+   "slots": [
+    {
+     "day": "tue",
+     "startTime": "16:00",
+     "endTime": "17:30",
+     "available": false
+    },
+    {
+     "day": "thu",
+     "startTime": "16:00",
+     "endTime": "17:30",
+     "available": false
+    },
+    {
+     "day": "mon",
+     "startTime": "16:00",
+     "endTime": "17:30",
+     "available": false
+    },
+    {
+     "day": "wed",
+     "startTime": "16:00",
+     "endTime": "17:30",
+     "available": true
+    },
+    {
+     "day": "fri",
+     "startTime": "16:00",
+     "endTime": "17:30",
+     "available": false
+    }
+   ],
+   "placeUrl": "http://place.map.kakao.com/1174822149"
   },
   {
    "id": "kakao-186921115",
@@ -5667,73 +5716,6 @@
     }
    ],
    "placeUrl": "http://place.map.kakao.com/798281222"
-  },
-  {
-   "id": "kakao-672326737",
-   "name": "오감랭귀지 광교본원",
-   "address": "경기 수원시 영통구 에듀타운로 102",
-   "phone": "010-7582-5905",
-   "distanceKm": 1.59,
-   "subjects": [
-    "english"
-   ],
-   "shuttleAvailable": false,
-   "monthlyCostKRW": 310000,
-   "fitScore": 87,
-   "emoji": "🇺🇸",
-   "lng": 127.046439172318,
-   "lat": 37.2895767657154,
-   "slots": [
-    {
-     "day": "tue",
-     "startTime": "14:00",
-     "endTime": "15:00",
-     "available": true
-    },
-    {
-     "day": "thu",
-     "startTime": "14:00",
-     "endTime": "15:00",
-     "available": false
-    },
-    {
-     "day": "tue",
-     "startTime": "16:00",
-     "endTime": "17:30",
-     "available": true
-    },
-    {
-     "day": "thu",
-     "startTime": "16:00",
-     "endTime": "17:30",
-     "available": true
-    },
-    {
-     "day": "fri",
-     "startTime": "16:00",
-     "endTime": "17:30",
-     "available": true
-    },
-    {
-     "day": "mon",
-     "startTime": "16:00",
-     "endTime": "17:00",
-     "available": true
-    },
-    {
-     "day": "wed",
-     "startTime": "16:00",
-     "endTime": "17:00",
-     "available": true
-    },
-    {
-     "day": "fri",
-     "startTime": "16:00",
-     "endTime": "17:00",
-     "available": true
-    }
-   ],
-   "placeUrl": "http://place.map.kakao.com/672326737"
   },
   {
    "id": "kakao-1257109082",
