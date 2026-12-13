@@ -4,7 +4,7 @@
   "lng": 127.0457384937563,
   "lat": 37.30389632012045
  },
- "generatedAt": "2026-12-12T10:24:32.030Z",
+ "generatedAt": "2026-12-13T08:22:07.909Z",
  "academies": [
   {
    "id": "kakao-706775175",
@@ -589,49 +589,6 @@
    "placeUrl": "http://place.map.kakao.com/1174822149"
   },
   {
-   "id": "kakao-186921115",
-   "name": "플레이팩토 탑창의스쿨",
-   "address": "경기 수원시 영통구 웰빙타운로49번길 36",
-   "phone": "010-3706-2276",
-   "distanceKm": 0.12,
-   "subjects": [
-    "math"
-   ],
-   "shuttleAvailable": true,
-   "monthlyCostKRW": 220000,
-   "fitScore": 95,
-   "emoji": "📐",
-   "lng": 127.047113505132,
-   "lat": 37.3039552491208,
-   "slots": [
-    {
-     "day": "tue",
-     "startTime": "17:00",
-     "endTime": "18:00",
-     "available": true
-    },
-    {
-     "day": "thu",
-     "startTime": "17:00",
-     "endTime": "18:00",
-     "available": true
-    },
-    {
-     "day": "mon",
-     "startTime": "15:00",
-     "endTime": "16:30",
-     "available": true
-    },
-    {
-     "day": "wed",
-     "startTime": "15:00",
-     "endTime": "16:30",
-     "available": true
-    }
-   ],
-   "placeUrl": "http://place.map.kakao.com/186921115"
-  },
-  {
    "id": "kakao-2127976354",
    "name": "가우스수학 인재관학원",
    "address": "경기 수원시 영통구 웰빙타운로49번길 36",
@@ -685,6 +642,49 @@
     }
    ],
    "placeUrl": "http://place.map.kakao.com/2127976354"
+  },
+  {
+   "id": "kakao-186921115",
+   "name": "플레이팩토 탑창의스쿨",
+   "address": "경기 수원시 영통구 웰빙타운로49번길 36",
+   "phone": "010-3706-2276",
+   "distanceKm": 0.12,
+   "subjects": [
+    "math"
+   ],
+   "shuttleAvailable": true,
+   "monthlyCostKRW": 220000,
+   "fitScore": 95,
+   "emoji": "📐",
+   "lng": 127.047113505132,
+   "lat": 37.3039552491208,
+   "slots": [
+    {
+     "day": "tue",
+     "startTime": "17:00",
+     "endTime": "18:00",
+     "available": true
+    },
+    {
+     "day": "thu",
+     "startTime": "17:00",
+     "endTime": "18:00",
+     "available": true
+    },
+    {
+     "day": "mon",
+     "startTime": "15:00",
+     "endTime": "16:30",
+     "available": true
+    },
+    {
+     "day": "wed",
+     "startTime": "15:00",
+     "endTime": "16:30",
+     "available": true
+    }
+   ],
+   "placeUrl": "http://place.map.kakao.com/186921115"
   },
   {
    "id": "kakao-1573003385",
@@ -9682,49 +9682,6 @@
     }
    ],
    "placeUrl": "http://place.map.kakao.com/1229266236"
-  },
-  {
-   "id": "kakao-17628704",
-   "name": "경희대한미태권도특공무술",
-   "address": "경기 용인시 수지구 광교중앙로 320",
-   "phone": "031-276-8279",
-   "distanceKm": 2.23,
-   "subjects": [
-    "taekwondo"
-   ],
-   "shuttleAvailable": true,
-   "monthlyCostKRW": 180000,
-   "fitScore": 68,
-   "emoji": "🥋",
-   "lng": 127.069964050512,
-   "lat": 37.2983620266624,
-   "slots": [
-    {
-     "day": "tue",
-     "startTime": "15:00",
-     "endTime": "16:00",
-     "available": true
-    },
-    {
-     "day": "thu",
-     "startTime": "15:00",
-     "endTime": "16:00",
-     "available": true
-    },
-    {
-     "day": "mon",
-     "startTime": "14:00",
-     "endTime": "15:00",
-     "available": true
-    },
-    {
-     "day": "wed",
-     "startTime": "14:00",
-     "endTime": "15:00",
-     "available": false
-    }
-   ],
-   "placeUrl": "http://place.map.kakao.com/17628704"
   },
   {
    "id": "kakao-1327374257",
