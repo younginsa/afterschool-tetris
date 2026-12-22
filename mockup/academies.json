@@ -4,7 +4,7 @@
   "lng": 127.0457384937563,
   "lat": 37.30389632012045
  },
- "generatedAt": "2026-12-20T23:02:49.353Z",
+ "generatedAt": "2026-12-22T01:57:29.905Z",
  "academies": [
   {
    "id": "kakao-706775175",
@@ -2941,6 +2941,67 @@
    "placeUrl": "http://place.map.kakao.com/184122943"
   },
   {
+   "id": "kakao-193743087",
+   "name": "청담어학원 광교브랜치",
+   "address": "경기 수원시 영통구 광교로 146",
+   "phone": "031-215-9407",
+   "distanceKm": 1.26,
+   "subjects": [
+    "english"
+   ],
+   "shuttleAvailable": true,
+   "monthlyCostKRW": 320000,
+   "fitScore": 63,
+   "emoji": "🇺🇸",
+   "lng": 127.04857605051988,
+   "lat": 37.29279351452786,
+   "slots": [
+    {
+     "day": "tue",
+     "startTime": "14:00",
+     "endTime": "15:30",
+     "available": false
+    },
+    {
+     "day": "thu",
+     "startTime": "14:00",
+     "endTime": "15:30",
+     "available": true
+    },
+    {
+     "day": "mon",
+     "startTime": "17:30",
+     "endTime": "19:00",
+     "available": true
+    },
+    {
+     "day": "wed",
+     "startTime": "17:30",
+     "endTime": "19:00",
+     "available": true
+    },
+    {
+     "day": "fri",
+     "startTime": "17:30",
+     "endTime": "19:00",
+     "available": true
+    },
+    {
+     "day": "tue",
+     "startTime": "14:00",
+     "endTime": "15:00",
+     "available": true
+    },
+    {
+     "day": "thu",
+     "startTime": "14:00",
+     "endTime": "15:00",
+     "available": true
+    }
+   ],
+   "placeUrl": "http://place.map.kakao.com/193743087"
+  },
+  {
    "id": "kakao-1357155838",
    "name": "진영어교습소",
    "address": "경기 수원시 영통구 센트럴타운로 107",
@@ -5734,49 +5795,6 @@
     }
    ],
    "placeUrl": "http://place.map.kakao.com/1936103119"
-  },
-  {
-   "id": "kakao-798281222",
-   "name": "프랜시스파커 광교원",
-   "address": "경기 수원시 영통구 에듀타운로 102",
-   "phone": "031-217-0533",
-   "distanceKm": 1.59,
-   "subjects": [
-    "english"
-   ],
-   "shuttleAvailable": true,
-   "monthlyCostKRW": 330000,
-   "fitScore": 86,
-   "emoji": "🇺🇸",
-   "lng": 127.04669968945952,
-   "lat": 37.28959198085773,
-   "slots": [
-    {
-     "day": "tue",
-     "startTime": "17:00",
-     "endTime": "18:00",
-     "available": true
-    },
-    {
-     "day": "thu",
-     "startTime": "17:00",
-     "endTime": "18:00",
-     "available": true
-    },
-    {
-     "day": "mon",
-     "startTime": "15:00",
-     "endTime": "16:00",
-     "available": true
-    },
-    {
-     "day": "wed",
-     "startTime": "15:00",
-     "endTime": "16:00",
-     "available": false
-    }
-   ],
-   "placeUrl": "http://place.map.kakao.com/798281222"
   },
   {
    "id": "kakao-1257109082",
