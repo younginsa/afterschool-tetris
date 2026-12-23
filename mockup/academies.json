@@ -4,7 +4,7 @@
   "lng": 127.0457384937563,
   "lat": 37.30389632012045
  },
- "generatedAt": "2026-12-23T00:09:35.861Z",
+ "generatedAt": "2026-12-23T23:56:41.255Z",
  "academies": [
   {
    "id": "kakao-706775175",
@@ -589,49 +589,6 @@
    "placeUrl": "http://place.map.kakao.com/1174822149"
   },
   {
-   "id": "kakao-186921115",
-   "name": "플레이팩토 탑창의스쿨",
-   "address": "경기 수원시 영통구 웰빙타운로49번길 36",
-   "phone": "010-3706-2276",
-   "distanceKm": 0.12,
-   "subjects": [
-    "math"
-   ],
-   "shuttleAvailable": true,
-   "monthlyCostKRW": 220000,
-   "fitScore": 95,
-   "emoji": "📐",
-   "lng": 127.047113505132,
-   "lat": 37.3039552491208,
-   "slots": [
-    {
-     "day": "tue",
-     "startTime": "17:00",
-     "endTime": "18:00",
-     "available": true
-    },
-    {
-     "day": "thu",
-     "startTime": "17:00",
-     "endTime": "18:00",
-     "available": true
-    },
-    {
-     "day": "mon",
-     "startTime": "15:00",
-     "endTime": "16:30",
-     "available": true
-    },
-    {
-     "day": "wed",
-     "startTime": "15:00",
-     "endTime": "16:30",
-     "available": true
-    }
-   ],
-   "placeUrl": "http://place.map.kakao.com/186921115"
-  },
-  {
    "id": "kakao-2127976354",
    "name": "가우스수학 인재관학원",
    "address": "경기 수원시 영통구 웰빙타운로49번길 36",
@@ -728,6 +685,49 @@
     }
    ],
    "placeUrl": "http://place.map.kakao.com/1573003385"
+  },
+  {
+   "id": "kakao-186921115",
+   "name": "플레이팩토 탑창의스쿨",
+   "address": "경기 수원시 영통구 웰빙타운로49번길 36",
+   "phone": "010-3706-2276",
+   "distanceKm": 0.12,
+   "subjects": [
+    "math"
+   ],
+   "shuttleAvailable": true,
+   "monthlyCostKRW": 220000,
+   "fitScore": 95,
+   "emoji": "📐",
+   "lng": 127.047113505132,
+   "lat": 37.3039552491208,
+   "slots": [
+    {
+     "day": "tue",
+     "startTime": "17:00",
+     "endTime": "18:00",
+     "available": true
+    },
+    {
+     "day": "thu",
+     "startTime": "17:00",
+     "endTime": "18:00",
+     "available": true
+    },
+    {
+     "day": "mon",
+     "startTime": "15:00",
+     "endTime": "16:30",
+     "available": true
+    },
+    {
+     "day": "wed",
+     "startTime": "15:00",
+     "endTime": "16:30",
+     "available": true
+    }
+   ],
+   "placeUrl": "http://place.map.kakao.com/186921115"
   },
   {
    "id": "kakao-1796281912",
@@ -4387,7 +4387,7 @@
    "id": "kakao-26481630",
    "name": "엠포스 수학학원",
    "address": "경기 수원시 영통구 센트럴타운로 92",
-   "phone": "",
+   "phone": "031-212-3669",
    "distanceKm": 1.43,
    "subjects": [
     "math"
